@@ -4,8 +4,7 @@
 
 Download VMware Workstation Player or Pro from the official VMware website. Choose the version compatible with your operating system (Windows/Linux).
 
-![Download VMware](<img width="1919" height="1036" alt="step-1-broadcom com" src="https://github.com/user-attachments/assets/224f4cb1-e550-4bd5-85e3-c6a04485720f" />
-)
+![Download VMware](step-1-broadcom.com.jpg)
 
 ---
 
