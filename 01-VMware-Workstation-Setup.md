@@ -54,7 +54,7 @@ Navigate to the official VMware Workstation page: (https://www.vmware.com/produc
 
 Double-click the downloaded `.exe` file to launch the installer. Click **Next** on the welcome screen to continue.
 
-![Welcome Screen](screenshots/step-2-installer.png)
+![Welcome Screen](screenshots/step2-welcome-screen.png)
 
 ---
 
