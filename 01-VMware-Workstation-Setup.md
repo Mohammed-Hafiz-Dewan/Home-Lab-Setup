@@ -92,4 +92,4 @@ Double-click the VMware Workstation Pro icon on your desktop to launch the appli
 
 ![VMware Home Screen](screenshots/step6-1-installation-completed.png)
 
-<h1 align="center">Setup complete. Now you're ready to build your home lab!</h1>
+<h1 align="center">Setup complete. Now you're ready to build your home lab!💻🚀</h1>
