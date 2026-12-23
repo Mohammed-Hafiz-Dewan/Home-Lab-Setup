@@ -12,7 +12,8 @@ Download VMware Workstation Player or Pro from the official VMware website. Choo
 
 text here
 
-![Download VMware](screenshots/)
+![Download VMware]()
+
 ---
 
 ## Step 2: Run the Installer
