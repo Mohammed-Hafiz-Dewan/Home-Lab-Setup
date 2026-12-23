@@ -3,12 +3,16 @@
 
 <h1 align="center">VMware Workstation Setup</h1>
 
+
 ## Step 1: Download VMware Workstation
 
 Download VMware Workstation Player or Pro from the official VMware website. Choose the version compatible with your operating system (Windows/Linux).
 
-![Download VMware]()
+![Download VMware](screenshots/)
 
+text here
+
+![Download VMware](screenshots/)
 ---
 
 ## Step 2: Run the Installer
