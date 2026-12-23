@@ -8,7 +8,9 @@
 
 Download VMware Workstation Pro from the official VMware website. Choose the version compatible with your operating system (Windows/Linux).
 
-### 1.1 Visit the Official Website (https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion)
+### 1.1 Visit the Official Website 
+
+Navigate to the official VMware Workstation page: (https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion)
 
 ![Download VMware](screenshots/step1-1-homepage.png)
 
