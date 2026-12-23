@@ -1,7 +1,7 @@
 ![Download VMware](screenshots/vmware_workstation_pro_image.png)
 
 
-# VMware Workstation Setup
+<h1 align="center">VMware Workstation Setup</h1>
 
 ## Step 1: Download VMware Workstation
 
