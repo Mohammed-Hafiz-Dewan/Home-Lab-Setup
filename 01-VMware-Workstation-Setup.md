@@ -10,11 +10,15 @@ Download VMware Workstation Pro from the official VMware website. Choose the ver
 
 ### 1.1 Visit the Official Website (https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion)
 
-![Download VMware](screenshots/)
+![Download VMware](screenshots/step1-1-homepage.png)
 
-text here
+### 1.2 Navigate to Workstation Pro
 
-![Download VMware]()
+![Download VMware](screenshots/step1-2-workstation-page.png)
+
+### 1.3 Register as a User
+
+![Download VMware](screenshots/step1-3-register-user.png)
 
 ---
 
