@@ -1,4 +1,4 @@
-![Download VMware](1. vmware_workstation_pro_image.png)
+![Download VMware](vmware_workstation_pro_image.png)
 
 
 # VMware Workstation Setup
