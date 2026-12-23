@@ -6,7 +6,9 @@
 
 ## Step 1: Download VMware Workstation
 
-Download VMware Workstation Player or Pro from the official VMware website. Choose the version compatible with your operating system (Windows/Linux).
+Download VMware Workstation Pro from the official VMware website. Choose the version compatible with your operating system (Windows/Linux).
+
+### 1.1 Visit the Official Website (https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion)
 
 ![Download VMware](screenshots/)
 
