@@ -30,7 +30,19 @@ Download VMware Workstation Pro from the official VMware website. Choose the ver
 
 ### 1.6 My Downloads (Select VMware Workstation Pro)
 
-![Download VMware](step1-6-select-VMware Workstation Pro.png)
+![Download VMware](step1-6-select-VMware-Workstation-Pro.png)
+
+### 1.7 VMware Workstation Pro (Choose the version compatible with your operating system (Windows/Linux).)
+
+![Download VMware](screenshots/step1-7-choose-version-operating-system.png)
+
+### 1.8 VMware Workstation Pro (For Windows) 26H2 (First select Terms & Conditions before proceeding and then check this box.)
+
+![Download VMware](screenshots/step1-8-select-terms-conditions.png)
+
+### 1.9 Download the Installer
+
+![Download VMware](screenshots/step1-9-download-installer.png)
 
 ---
 
