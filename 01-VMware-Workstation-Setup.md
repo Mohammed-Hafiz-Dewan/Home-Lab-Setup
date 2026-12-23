@@ -62,7 +62,7 @@ Double-click the downloaded `.exe` file to launch the installer. Click **Next** 
 
 Read the license agreement carefully. Check the box **"I accept the terms in the License Agreement"** and then click **Next**.
 
-![License Agreement](screenshots/step-3-license.png)
+![License Agreement](screenshots/step3-license-agreement.png)
 
 ---
 
@@ -70,7 +70,7 @@ Read the license agreement carefully. Check the box **"I accept the terms in the
 
 Choose the installation directory (the default location is fine) and select any additional features you need. Click **Next**.
 
-![Installation Location](screenshots/step-4-location.png)
+![Installation Location](screenshots/step4-installation-location.png)
 
 ---
 
@@ -78,7 +78,7 @@ Choose the installation directory (the default location is fine) and select any 
 
 On this screen, you can uncheck optional settings like product updates and the Customer Experience Improvement Program. Click **Next** to proceed.
 
-![User Experience Settings](screenshots/step-5-settings.png)
+![User Experience Settings](screenshots/step5-user-experience-settings.png)
 
 ---
 
@@ -86,4 +86,8 @@ On this screen, you can uncheck optional settings like product updates and the C
 
 Click **Install** to begin the installation. Wait a few moments for the process to complete. Once finished, click **Finish** to close the wizard.
 
-![Installation Complete](screenshots/step-6-install.png)
+![Installation Complete](screenshots/step6-0-install.png)
+
+Double-click the VMware Workstation Pro icon on your desktop to launch the application. Once it opens, you will see the Home screen as shown below.
+
+![VMware Home Screen](screenshots/step6-1-installation-completed.png)
