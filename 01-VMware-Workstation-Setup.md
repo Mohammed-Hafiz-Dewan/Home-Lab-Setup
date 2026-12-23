@@ -12,6 +12,8 @@ Download VMware Workstation Pro from the official VMware website. Choose the ver
 
 Navigate to the official VMware Workstation page: (https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion)
 
+> **Note:** Broadcom's support portal may display broken text or fonts in Google Chrome due to a known rendering issue. If you encounter this, please try accessing the link in an alternative browser such as Brave, Microsoft Edge, or Firefox.
+
 ![Download VMware](screenshots/step1-1-homepage.png)
 
 ### 1.2 Navigate to Workstation Pro
