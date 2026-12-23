@@ -91,3 +91,5 @@ Click **Install** to begin the installation. Wait a few moments for the process 
 Double-click the VMware Workstation Pro icon on your desktop to launch the application. Once it opens, you will see the Home screen as shown below.
 
 ![VMware Home Screen](screenshots/step6-1-installation-completed.png)
+
+<h1 align="center">Setup complete. Now you're ready to build your home lab!</h1>
