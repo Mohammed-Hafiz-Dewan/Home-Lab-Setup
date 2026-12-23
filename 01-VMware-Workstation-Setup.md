@@ -20,6 +20,18 @@ Download VMware Workstation Pro from the official VMware website. Choose the ver
 
 ![Download VMware](screenshots/step1-3-register-user.png)
 
+### 1.4 Login as a User
+
+![Download VMware](screenshots/step1-4-login-user.png)
+
+### 1.5 My Downloads (Free Software Downloads available HERE)
+
+![Downloads VMware](screenshots/step1-5-my-downloads.png)
+
+### 1.6 My Downloads (Select VMware Workstation Pro)
+
+![Download VMware](step1-6-select-VMware Workstation Pro.png)
+
 ---
 
 ## Step 2: Run the Installer
