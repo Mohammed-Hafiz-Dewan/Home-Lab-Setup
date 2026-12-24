@@ -1,4 +1,4 @@
-![Download VMware](screenshots/vmware_workstation_pro_image.png)
+![VMware Banner](screenshots/vmware_workstation_pro_image.png)
 
 
 <h1 align="center">VMware Workstation Setup</h1>
