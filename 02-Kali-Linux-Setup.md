@@ -48,7 +48,9 @@ Select **Linux** as the guest operating system and **Debian 10.x 64-bit** (or th
 ![Select Guest OS](screenshots/kali/step2-4-guest-os-version.png)
 
 ### 2.5 Name the Virtual Machine
-Give a meaningful name, e.g., `Kali-Linux-Attacker`.
+Give a meaningful name, e.g., `Kali-Linux-Attacker` and select the location for this virtual machine.
+
+![Name & Location](screenshots/kali/step2-5-vm-name-location.png)
 
 ### 2.6 Specify Disk Capacity
 Set disk size to at least **40 GB** and choose **Store virtual disk as a single file**.
