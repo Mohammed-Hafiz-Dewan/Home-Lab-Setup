@@ -9,7 +9,7 @@ Download the official Kali Linux ISO from the official website.
 ### 1.1 Visit the Official Kali Website
 Navigate to the official Kali Website page: (https://www.kali.org/get-kali/#kali-platforms)
 
-![Kali Official Website](screenshots/kali/step1-1-homepage.png)
+![Kali Official Website](screenshots/kali/)
 
 ### 1.2 Choose the Installer Image
 Select the **Installer** image (recommended for VMware) for your architecture (64-bit).
