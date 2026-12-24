@@ -60,6 +60,8 @@ Set disk size to at least **50 GB** and choose **Store virtual disk as a single 
 ### 2.7 Customize Hardware (Optional)
 You may increase RAM (e.g., 4 GB) and CPU cores (e.g., 2) for better performance.
 
+![Customize Ram & CPU](screenshots/kali/step2-7-ram-cpu.png)
+
 ### 2.8 Finish
 Review the summary and click **Finish** to create the VM.
 
