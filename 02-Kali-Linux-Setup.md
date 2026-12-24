@@ -65,6 +65,8 @@ You may increase RAM (e.g., 4 GB) and CPU cores (e.g., 2) for better performance
 ### 2.8 Finish
 Review the summary and click **Finish** to create the VM.
 
+![Finish](screenshots/kali/step2-8-review-finish.png)
+
 ---
 
 ## Step 3: Install Kali Linux
