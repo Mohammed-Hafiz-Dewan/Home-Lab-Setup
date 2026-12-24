@@ -53,9 +53,9 @@ Give a meaningful name, e.g., `Kali-Linux-Attacker` and select the location for 
 ![Name & Location](screenshots/kali/step2-5-vm-name-location.png)
 
 ### 2.6 Specify Disk Capacity
-Set disk size to at least **40 GB** and choose **Store virtual disk as a single file**.
+Set disk size to at least **50 GB** and choose **Store virtual disk as a single file**.
 
-![Disk Capacity](screenshots/kali-disk-capacity.png)
+![Disk Capacity](screenshots/kali/step2-6-disk-capacity.png)
 
 ### 2.7 Customize Hardware (Optional)
 You may increase RAM (e.g., 4 GB) and CPU cores (e.g., 2) for better performance.
