@@ -35,6 +35,8 @@ Click **Create a New Virtual Machine** from the Home screen.
 ### 2.2 Select Configuration Type
 Choose **Typical (recommended)** and click Next.
 
+![Configure Type](screenshots/kali/step2-2-configuration-type.png)
+
 ### 2.3 Select Installer Disc Image
 Choose **Installer disc image file (iso)** and browse to the downloaded Kali Linux ISO.
 
