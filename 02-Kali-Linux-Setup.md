@@ -1,4 +1,4 @@
-![Kali Banner](screenshots/banner-kali-offensive-security.png)
+![Kali Banner](screenshots/)
 
 <h1 align="center">Kali Linux Setup in VMware Workstation</h1>
 
