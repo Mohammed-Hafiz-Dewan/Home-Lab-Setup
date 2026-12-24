@@ -17,9 +17,9 @@ Select the **Installer** image (recommended for VMware) for your architecture (6
 ![Kali Installer Selection](screenshots/kali/step1-2-installer-image.png)
 
 ### 1.3 Download the ISO
-Wait for the download to complete. Verify the SHA256 checksum if possible.
+Wait for the download to complete the ISO file.
 
-![Kali ISO Download](screenshots/kali-iso-download.png)
+![Kali ISO Download](screenshots/kali/step1-3-download-iso.png)
 
 ---
 
