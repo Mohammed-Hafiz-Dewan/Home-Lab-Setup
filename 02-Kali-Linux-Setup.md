@@ -1,4 +1,6 @@
-# Kali Linux Setup in VMware Workstation
+![Kali Banner](screenshots/banner-kali-offensive-security.png)
+
+<h1 align="center">Kali Linux Setup in VMware Workstation</h1>
 
 ## Step 1: Download Kali Linux ISO
 
