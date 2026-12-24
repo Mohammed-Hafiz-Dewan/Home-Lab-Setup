@@ -45,6 +45,8 @@ Choose **Installer disc image file (iso)** and browse to the downloaded Kali Lin
 ### 2.4 Select Guest Operating System
 Select **Linux** as the guest operating system and **Debian 10.x 64-bit** (or the closest available version) from the dropdown.
 
+![Select Guest OS](screenshots/kali/step2-4-guest-os-version.png)
+
 ### 2.5 Name the Virtual Machine
 Give a meaningful name, e.g., `Kali-Linux-Attacker`.
 
