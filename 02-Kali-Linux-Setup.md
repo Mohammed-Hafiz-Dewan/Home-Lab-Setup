@@ -14,7 +14,7 @@ Navigate to the official Kali Website page: (https://www.kali.org/get-kali/#kali
 ### 1.2 Choose the Installer Image
 Select the **Installer** image (recommended for VMware) for your architecture (64-bit).
 
-![Kali Installer Selection](screenshots/kali-installer-select.png)
+![Kali Installer Selection](screenshots/kali/step1-2-installer-image.png)
 
 ### 1.3 Download the ISO
 Wait for the download to complete. Verify the SHA256 checksum if possible.
