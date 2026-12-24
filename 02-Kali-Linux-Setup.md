@@ -30,7 +30,7 @@ Open VMware Workstation Pro and create a new virtual machine.
 ### 2.1 Open New Virtual Machine Wizard
 Click **Create a New Virtual Machine** from the Home screen.
 
-![New VM Wizard](screenshots/kali-new-vm.png)
+![New VM Wizard](screenshots/kali/step2-1-create-new-vm.png)
 
 ### 2.2 Select Configuration Type
 Choose **Typical (recommended)** and click Next.
