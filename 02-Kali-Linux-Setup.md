@@ -40,7 +40,7 @@ Choose **Typical (recommended)** and click Next.
 ### 2.3 Select Installer Disc Image
 Choose **Installer disc image file (iso)** and browse to the downloaded Kali Linux ISO.
 
-![Select ISO](screenshots/kali-select-iso.png)
+![Select ISO](screenshots/kali/step2-3-select-installer-disc.png)
 
 ### 2.4 Select Guest Operating System
 Select **Linux** as the guest operating system and **Debian 10.x 64-bit** (or the closest available version) from the dropdown.
