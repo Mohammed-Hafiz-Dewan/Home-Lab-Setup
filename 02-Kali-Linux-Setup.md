@@ -134,7 +134,7 @@ The installation is now complete. Click **Continue** to reboot the virtual machi
 
 ![Installation Complete](screenshots/kali/step3-reboot.png)
 
-![Login into Kali](screenshots/kali
+![Login into Kali](screenshots/kali/step3-11-login-password.png)
 
 ---
 
