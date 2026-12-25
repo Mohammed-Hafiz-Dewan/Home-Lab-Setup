@@ -76,7 +76,7 @@ Power on the virtual machine and follow the Kali Linux installer.
 ### 3.1 Boot the Installer
 Select **Graphical Install** from the boot menu.
 
-![Boot Menu](screenshots/kali-boot-menu.png)
+![Boot Menu](screenshots/kali/step3-1-boot-menu.png)
 
 ### 3.2 Language and Location
 Choose your preferred language, location, and keyboard layout.
