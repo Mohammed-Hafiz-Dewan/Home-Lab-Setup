@@ -81,22 +81,60 @@ Select **Graphical Install** from the boot menu.
 ### 3.2 Language and Location
 Choose your preferred language, location, and keyboard layout.
 
+![Language](screenshots/kali/step3-2-select-language.png)
+
+![Location](screenshots/kali/step3-3.1-select-location.png)
+
+![Location](screenshots/kali/step3-3.2-select-location.png)
+
+![Location](screenshots/kali/step3-3.3-select-location.png)
+
+![Configure Locales](screenshots/kali/step3-3.4-configure-locales.png)
+
+![Configure Keyboard](screenshots/kali/step3-3.5-keyboard-configure.png)
+
 ### 3.3 Network Configuration
 Set hostname (e.g., `kali`) and domain name (optional).
+
+![Host Name](screenshots/kali/step3-4-host-name.png)
+
+![Domain Name](screenshots/kali/step3-5-domain-name.png)
 
 ### 3.4 User and Password
 Set the root password and create a standard user account.
 
+![User Name](screenshots/kali/step3-6-user-name.png)
+
+![User Password](screenshots/kali/step3-7-password.png)
+
 ### 3.5 Disk Partitioning
 Choose **Guided - use entire disk** and select the virtual disk.
 
-![Disk Partitioning](screenshots/kali-partition.png)
+![Disk Partitioning](screenshots/kali/step3-8-partition-disks.png)
+
+![Disk Partitioning](screenshots/kali/step3-8-1-partition-disks.png)
+
+![Disk Partitioning](screenshots/kali/step3-8-2-partition-disks.png)
+
+![Disk Partitioning](screenshots/kali/step3-8-3-finish-partition.png)
+
+![Disk Partitioning](screenshots/kali/step3-8-4-changes-disks.png)
 
 ### 3.6 Install the System
 Wait for the installation to complete.
 
+![Software Selection](screenshots/kali/step3-9-software-selection.png)
+
+![Grub Boot Loader](screenshots/kali/step3-10-install-gurb-boot-loader.png)
+
+![Grub Boot Loader](screenshots/kali/step3-10-1-install-grub-boot-loader.png)
+
 ### 3.7 Reboot
-Remove the ISO from the virtual CD/DVD drive and reboot the VM.
+The installation is now complete. Click **Continue** to reboot the virtual machine. Once it reboots, you will be able to log into your new Kali Linux system.
+
+![Installation Complete](screenshots/kali/step3-reboot.png)
+
+![Login into Kali](screenshots/kali
 
 ---
 
