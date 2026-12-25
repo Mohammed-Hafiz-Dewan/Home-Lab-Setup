@@ -138,9 +138,11 @@ The installation is now complete. Click **Continue** to reboot the virtual machi
 
 ---
 
-## Step 4: Post-Installation Setup
+## Step 4: Kali Linux Ready 🚀
 
-After logging in, run the following commands to update the system and install VMware tools.
+<h2 align="center">Happy hacking and ethical testing! 💻🐉🚀</h2>
+<p align="center"><i>Remember: Always test only in authorized and controlled environments.</i></p>
 
-```bash
-sudo apt update && sudo apt upgrade -y
+![Kali Linux Ready](screenshots/kali/step3-12-happy-ethical-testing.png)
+
+```
