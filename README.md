@@ -22,7 +22,7 @@ Follow the guides in order:
 
 1. [VMware Workstation Setup](./01-VMware-Workstation-Setup.md)
 2. [Kali Linux Setup](./02-Kali-Linux-Setup.md)
-3. [Metasploitable Setup](./03-Metasploitable-Setup.md)
+3. [Metasploitable-2-Linux Setup](./03-Metasploitable-2-Linux-Setup.md)
 
 ---
 
