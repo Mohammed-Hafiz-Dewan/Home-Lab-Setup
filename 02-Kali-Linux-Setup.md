@@ -136,13 +136,9 @@ The installation is now complete. Click **Continue** to reboot the virtual machi
 
 ![Login into Kali](screenshots/kali/step3-11-login-password.png)
 
----
-
 ## Step 4: Kali Linux Ready 🚀
 
 <h2 align="center">Happy hacking and ethical testing! 💻🐉🚀</h2>
 <p align="center"><i>Remember: Always test only in authorized and controlled environments.</i></p>
 
 ![Kali Linux Ready](screenshots/kali/step3-12-happy-ethical-testing.png)
-
-```
