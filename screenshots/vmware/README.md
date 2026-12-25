@@ -1,1 +1,1 @@
-## VMware Workstation setup screenshots.
+## Screenshots for the VMware Workstation Pro setup guide.
