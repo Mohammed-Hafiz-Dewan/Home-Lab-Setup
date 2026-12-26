@@ -36,6 +36,10 @@ In VMware Workstation Pro, go to **File → Open** and select `Metasploitable.vm
 ### 3.1 Set Network Adapter
 Go to **VM → Settings → Network Adapter** and select **Host-only** or **NAT**. Never use Bridged.
 
+![VM Settings](screenshots/metasploitable-2/step3-1-vm-settings.png)
+
+![Network Settings](screenshots/metasploitable-2/step3-2-network-settings.png)
+
 ## Step 4: Boot and Login
 
 ### 4.1 Power On the VM
