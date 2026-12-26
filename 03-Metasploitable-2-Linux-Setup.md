@@ -4,9 +4,11 @@
 
 ## Step 1: Download Metasploitable 2
 
-Download the official Metasploitable 2 virtual machine from SourceForge or Rapid7.
+Download the official Metasploitable 2 virtual machine from Rapid7 or SourceForge.
 
 ### 1.1 Visit the Official Download Page
+
+[Metasploitable 2 Downlaod](https://docs.rapid7.com/metasploit/metasploitable-2/)
 [Metasploitable 2 Download](https://sourceforge.net/projects/metasploitable/)
 
 ### 1.2 Download the ZIP File
