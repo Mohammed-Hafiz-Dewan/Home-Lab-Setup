@@ -23,10 +23,12 @@ Follow the guides in order:
 1. [VMware Workstation Setup](./01-VMware-Workstation-Setup.md)
 2. [Kali Linux Setup](./02-Kali-Linux-Setup.md)
 3. [Metasploitable 2 Linux Setup](./03-Metasploitable-2-Linux-Setup.md)
-4. [Metasploitable 3 Linux Server Setup](Planned)
-5. [Metasploitable 3 Win Server 2008 Setup](Planned)
-6. [Vulnerable Windows XP Setup](Planned)
-7. [OWASP Broken Web Apps](Planned)
+4. [Metasploitable 3 Linux Server Setup]*(Planned)*
+5. [Metasploitable 3 Win Server 2008 Setup]*(Planned)*
+6. [Vulnerable Windows XP Setup]*(Planned)*
+7. [OWASP Broken Web Apps]*(Planned)*
+
+> *Guides marked as (Planned) will be added soon.*
 
 ---
 
