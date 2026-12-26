@@ -54,8 +54,12 @@ Start the virtual machine from VMware Workstation Pro and wait for it to boot.
 ![Power on VM](screenshots/metasploitable-2/step4-1-power-on-vm.png)
 
 ### 4.2 Login Credentials
+Use the following default credentials to log in to Metasploitable 2:
+
 - **Username:** `msfadmin`
 - **Password:** `msfadmin`
+
+> **Note:** These are the default credentials for Metasploitable 2. This VM is intentionally vulnerable and should only be run in an isolated lab environment.
 
 ![Login Credentials](screenshots/metasploitable-2/step4-2-log-in.png)
 
