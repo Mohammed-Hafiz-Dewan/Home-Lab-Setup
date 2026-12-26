@@ -28,8 +28,6 @@ Extract the downloaded archive to a folder.
 
 ![Extract Zip File](screenshots/metasploitable-2/step2-1-extract-zip.png)
 
----
-
 ### 2.2 Open the VMX File
 In VMware Workstation Pro, go to **File → Open** and select `Metasploitable.vmx`.
 
