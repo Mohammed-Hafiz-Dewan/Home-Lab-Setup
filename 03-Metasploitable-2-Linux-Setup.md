@@ -1,1 +1,38 @@
 ![Banner Metasploitalbe2](screenshots/metasploitable-2/banner-metasploitable-2.png)
+
+# Metasploitable 2 Linux Setup in VMware Workstation
+
+## Step 1: Download Metasploitable 2
+
+Download the official Metasploitable 2 virtual machine from SourceForge or Rapid7.
+
+### 1.1 Visit the Official Download Page
+[Metasploitable 2 Download](https://sourceforge.net/projects/metasploitable/)
+
+### 1.2 Download the ZIP File
+Download the `Metasploitable2-Linux.zip` archive.
+
+## Step 2: Extract and Open in VMware
+
+### 2.1 Extract the ZIP File
+Extract the downloaded archive to a folder.
+
+### 2.2 Open the VMX File
+In VMware Workstation Pro, go to **File → Open** and select `Metasploitable.vmx`.
+
+## Step 3: Configure Network Settings
+
+### 3.1 Set Network Adapter
+Go to **VM → Settings → Network Adapter** and select **Host-only** or **NAT**. Never use Bridged.
+
+## Step 4: Boot and Login
+
+### 4.1 Power On the VM
+### 4.2 Login Credentials
+- **Username:** `msfadmin`
+- **Password:** `msfadmin`
+
+### 4.3 Verify the IP Address
+Run `ifconfig` to check the VM's IP address.
+
+<h2 align="center">Metasploitable 2 is ready for practice! 💻🐉🚀</h2>
