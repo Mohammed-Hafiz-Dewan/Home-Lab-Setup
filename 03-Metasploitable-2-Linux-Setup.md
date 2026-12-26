@@ -12,11 +12,12 @@ Navigate to the RAPID7 Website page: (https://docs.rapid7.com/metasploit/metaspl
 
 ![Rapid7 Homepage](screenshots/metasploitable-2/step1-1-home-page-rapid7.png)
 
-![Download Metasploitable2](screenshots/metasploitable-2/step1-2-download-metasploitable.png)
-
-
 ### 1.2 Download the ZIP File
 Download the `Metasploitable2-Linux.zip` archive.
+
+![Download Metasploitable2](screenshots/metasploitable-2/step1-2-download-metasploitable.png)
+
+![Save Download File](screenshots/metasploitable-2/step1-3-save-download-file.png)
 
 ## Step 2: Extract and Open in VMware
 
