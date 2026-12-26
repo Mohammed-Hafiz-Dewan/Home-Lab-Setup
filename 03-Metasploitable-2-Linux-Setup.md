@@ -58,9 +58,11 @@ Go to **VM → Settings → Network Adapter** and select **Host-only** or **NAT*
 
 ![Login Credentials](screenshots/metasploitable-2/step4-2-log-in.png)
 
----
-
 ### 4.3 Verify the IP Address
 Run `ifconfig` to check the VM's IP address.
+
+![Verify IP](screenshots/metasploitable-2/step4-3-verify-ip.png)
+
+---
 
 <h2 align="center">Metasploitable 2 is ready for practice! 💻🐉🚀</h2>
