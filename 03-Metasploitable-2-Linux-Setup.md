@@ -49,6 +49,7 @@ Go to **VM → Settings → Network Adapter** and select **Host-only** or **NAT*
 ## Step 4: Boot and Login
 
 ### 4.1 Power On the VM
+Start the virtual machine from VMware Workstation Pro and wait for it to boot.
 
 ![Power on VM](screenshots/metasploitable-2/step4-1-power-on-vm.png)
 
