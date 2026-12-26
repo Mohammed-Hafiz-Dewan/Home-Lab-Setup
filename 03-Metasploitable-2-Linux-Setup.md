@@ -52,8 +52,6 @@ Go to **VM → Settings → Network Adapter** and select **Host-only** or **NAT*
 
 ![Power on VM](screenshots/metasploitable-2/step4-1-power-on-vm.png)
 
----
-
 ### 4.2 Login Credentials
 - **Username:** `msfadmin`
 - **Password:** `msfadmin`
