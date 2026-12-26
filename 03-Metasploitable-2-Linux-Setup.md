@@ -1,6 +1,6 @@
 ![Banner Metasploitalbe2](screenshots/metasploitable-2/banner-metasploitable-2.png)
 
-# Metasploitable 2 Linux Setup in VMware Workstation
+<h1 align="center">Metasploitable 2 Linux Setup in VMware Workstation</h1>
 
 ## Step 1: Download Metasploitable 2
 
