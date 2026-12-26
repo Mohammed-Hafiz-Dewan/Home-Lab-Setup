@@ -19,6 +19,8 @@ Download the `Metasploitable2-Linux.zip` archive.
 
 ![Save Download File](screenshots/metasploitable-2/step1-3-save-download-file.png)
 
+---
+
 ## Step 2: Extract and Open in VMware
 
 ### 2.1 Extract the ZIP File
@@ -26,10 +28,14 @@ Extract the downloaded archive to a folder.
 
 ![Extract Zip File](screenshots/metasploitable-2/step2-1-extract-zip.png)
 
+---
+
 ### 2.2 Open the VMX File
 In VMware Workstation Pro, go to **File → Open** and select `Metasploitable.vmx`.
 
 ![Select VMX](screenshots/metasploitable-2/step2-2-select-vmx.png)
+
+---
 
 ## Step 3: Configure Network Settings
 
@@ -39,6 +45,8 @@ Go to **VM → Settings → Network Adapter** and select **Host-only** or **NAT*
 ![VM Settings](screenshots/metasploitable-2/step3-1-vm-settings.png)
 
 ![Network Settings](screenshots/metasploitable-2/step3-2-network-settings.png)
+
+---
 
 ## Step 4: Boot and Login
 
