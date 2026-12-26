@@ -29,6 +29,8 @@ Extract the downloaded archive to a folder.
 ### 2.2 Open the VMX File
 In VMware Workstation Pro, go to **File → Open** and select `Metasploitable.vmx`.
 
+![Select VMX](screenshots/metasploitable-2/)
+
 ## Step 3: Configure Network Settings
 
 ### 3.1 Set Network Adapter
