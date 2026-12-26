@@ -24,7 +24,7 @@ Download the `Metasploitable2-Linux.zip` archive.
 ### 2.1 Extract the ZIP File
 Extract the downloaded archive to a folder.
 
-![Extract Zip File](screenshots/metasploitable-2/)
+![Extract Zip File](screenshots/metasploitable-2/step2-1-extract-zip.png)
 
 ### 2.2 Open the VMX File
 In VMware Workstation Pro, go to **File → Open** and select `Metasploitable.vmx`.
