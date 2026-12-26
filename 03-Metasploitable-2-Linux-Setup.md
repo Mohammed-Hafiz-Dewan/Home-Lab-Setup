@@ -8,8 +8,8 @@ Download the official Metasploitable 2 virtual machine from Rapid7 or SourceForg
 
 ### 1.1 Visit the Official Download Page
 
-[Metasploitable 2 Downlaod](https://docs.rapid7.com/metasploit/metasploitable-2/)
-[Metasploitable 2 Download](https://sourceforge.net/projects/metasploitable/)
+Navigate to the RAPID7 Website page: (https://docs.rapid7.com/metasploit/metasploitable-2/)
+Navigate to the SOURCEFORGE Website page: (https://sourceforge.net/projects/metasploitable/)
 
 ### 1.2 Download the ZIP File
 Download the `Metasploitable2-Linux.zip` archive.
