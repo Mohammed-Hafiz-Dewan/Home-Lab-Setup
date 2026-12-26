@@ -49,9 +49,18 @@ Go to **VM → Settings → Network Adapter** and select **Host-only** or **NAT*
 ## Step 4: Boot and Login
 
 ### 4.1 Power On the VM
+
+![Power on VM](screenshots/metasploitable-2/step4-1-power-on-vm.png)
+
+---
+
 ### 4.2 Login Credentials
 - **Username:** `msfadmin`
 - **Password:** `msfadmin`
+
+![Login Credentials](screenshots/metasploitable-2/step4-2-log-in.png)
+
+---
 
 ### 4.3 Verify the IP Address
 Run `ifconfig` to check the VM's IP address.
