@@ -63,6 +63,4 @@ Run `ifconfig` to check the VM's IP address.
 
 ![Verify IP](screenshots/metasploitable-2/step4-3-verify-ip.png)
 
----
-
 <h2 align="center">Metasploitable 2 is ready for practice! 💻🐉🚀</h2>
