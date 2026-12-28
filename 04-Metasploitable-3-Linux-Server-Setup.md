@@ -1,1 +1,62 @@
+![Lab Banner]()
 
+<h1 align="center">Metasploitable 3 Linux Server Setup in VMware Workstation</h1>
+
+## Step 1: Download Metasploitable 3 (Ubuntu 14.04) OVA
+
+Download the pre-built Metasploitable 3 (Ubuntu 14.04) `.ova` file from SourceForge.
+
+### 1.1 Visit the SourceForge Page
+Navigate to the official community build page:
+
+[Metasploitable 3 Ubuntu 14.04 Upgraded](https://sourceforge.net/projects/metasploitable3-ub1404upgraded/)
+
+### 1.2 Download the OVA File
+Click on the **Files** tab and download `Metasploitable3-ub1404.ova` (or the latest available version).
+
+![Download Page](screenshots/metasploitable3/download-page.png)
+
+---
+
+## Step 2: Import the OVA into VMware Workstation
+
+### 2.1 Open the OVA File
+In VMware Workstation Pro, go to **File → Open** and select the downloaded `.ova` file. Alternatively, extract the `.ova` archive (using 7-Zip or WinRAR) and open the `.vmx` or `.ovf` file inside.
+
+### 2.2 Import / Accept the Virtual Machine
+Follow the import wizard and click **Import** (or **Next**) to add the VM to your VMware library.
+
+![Import OVA](screenshots/metasploitable3/import-ova.png)
+
+---
+
+## Step 3: Configure Network Settings
+
+### 3.1 Set Network Adapter to Host-only
+Go to **VM → Settings → Network Adapter** and select **Host-only**. 
+> ⚠️ **Never use Bridged mode** for vulnerable machines, as it exposes the VM directly to your physical network.
+
+### 3.2 Save and Power On
+Save the settings and power on the virtual machine. Wait for it to boot completely.
+
+![Network Settings](screenshots/metasploitable3/network-settings.png)
+
+---
+
+## Step 4: Login to Metasploitable 3
+
+### 4.1 Default Login Credentials
+Use the following default credentials to log in:
+
+- **Username:** `vagrant`
+- **Password:** `vagrant`
+
+> **Note:** These are the default credentials for this pre-built Metasploitable 3 OVA. This VM is intentionally vulnerable and should only be run in an isolated lab environment.
+
+![Login Screen](screenshots/metasploitable3/login-screen.png)
+
+### 4.2 Verify Network Connectivity
+After logging in, check the IP address of the Metasploitable 3 VM:
+
+```bash
+ifconfig
