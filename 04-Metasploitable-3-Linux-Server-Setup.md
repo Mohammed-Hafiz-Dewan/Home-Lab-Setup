@@ -70,3 +70,5 @@ After logging in, check the IP address of the Metasploitable 3 VM:
 
 ```bash
 ifconfig
+```
+![Check Connectivity](screenshots/metasploitable3/step4-3-check-connectivity.png)
