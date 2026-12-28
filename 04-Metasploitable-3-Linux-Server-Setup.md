@@ -72,3 +72,4 @@ After logging in, check the IP address of the Metasploitable 3 VM:
 ifconfig
 ```
 ![Check Connectivity](screenshots/metasploitable3/step4-3-check-connectivity.png)
+<h2 align="center">Metasploitable 3 Linux Server is ready for practice! 💻🐧🚀</h2> ```
