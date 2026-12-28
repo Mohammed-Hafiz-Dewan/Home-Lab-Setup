@@ -1,6 +1,6 @@
 ![Banner](screenshots/metasploitable3/banner-metasploitable-3.png)
 
-<h1 align="center">Metasploitable 3 Linux Server Setup in VMware Workstation</h1>
+<h1 align="center">Metasploitable 3 Ubuntu Setup in VMware Workstation</h1>
 
 ## Step 1: Download Metasploitable 3 (Ubuntu 14.04) OVA
 
