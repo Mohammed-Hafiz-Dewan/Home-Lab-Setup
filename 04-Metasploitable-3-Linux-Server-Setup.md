@@ -63,7 +63,7 @@ Use the following default credentials to log in:
 
 > **Note:** These are the default credentials for this pre-built Metasploitable 3 OVA. This VM is intentionally vulnerable and should only be run in an isolated lab environment.
 
-![Login Screen](screenshots/metasploitable3/login-screen.png)
+![Login Screen](screenshots/metasploitable3/step4-2-log-in.png)
 
 ### 4.2 Verify Network Connectivity
 After logging in, check the IP address of the Metasploitable 3 VM:
