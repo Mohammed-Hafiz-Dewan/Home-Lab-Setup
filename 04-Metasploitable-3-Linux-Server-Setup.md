@@ -42,6 +42,10 @@ In the import wizard, enter a name for the VM and select the destination folder 
 Go to **VM → Settings → Network Adapter** and select **Host-only**. 
 > ⚠️ **Never use Bridged mode** for vulnerable machines, as it exposes the VM directly to your physical network.
 
+![Network Settings](screenshots/metasploitable3/step3-1-network-settings.png)
+
+![Network Host Only](screenshots/metaspolitable3/step3-2-network-host-only.png)
+
 ### 3.2 Save and Power On
 Save the settings and power on the virtual machine. Wait for it to boot completely.
 
