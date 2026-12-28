@@ -24,7 +24,7 @@ Click on the **Files** tab and download `Metasploitable3-ub1404.ova` (or the lat
 
 In VMware Workstation Pro, click **Open a Virtual Machine** from the Home screen and select the downloaded `.ova` file. VMware will automatically import the virtual machine.
 
-[Open Virtual Machine](screenshots/metasploitable3/step2-1-open-vm.png)
+![Open Virtual Machine](screenshots/metasploitable3/step2-1-open-vm.png)
 
 ### 2.2 Import / Accept the Virtual Machine
 
