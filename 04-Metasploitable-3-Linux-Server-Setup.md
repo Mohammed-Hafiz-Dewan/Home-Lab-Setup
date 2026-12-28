@@ -9,10 +9,12 @@ Download the pre-built Metasploitable 3 (Ubuntu 14.04) `.ova` file from SourceFo
 ### 1.1 Visit the SourceForge Page
 Navigate to the SourceForge website page: (https://sourceforge.net/projects/metasploitable3-ub1404upgraded/)
 
+![Home Page](screenshots/metasploitable3/step1-1-home-page.png)
+
 ### 1.2 Download the OVA File
 Click on the **Files** tab and download `Metasploitable3-ub1404.ova` (or the latest available version).
 
-![Download Page](screenshots/metasploitable3/download-page.png)
+![Download Page](screenshots/metasploitable3/step1-2-download-ova.png)
 
 ---
 
