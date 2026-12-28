@@ -1,4 +1,4 @@
-![Lab Banner]()
+![Lab Banner](screenshots/1.0 banner-metasploitable-3.png)
 
 <h1 align="center">Metasploitable 3 Linux Server Setup in VMware Workstation</h1>
 
