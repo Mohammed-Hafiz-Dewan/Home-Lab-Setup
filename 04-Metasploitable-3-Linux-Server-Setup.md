@@ -21,12 +21,18 @@ Click on the **Files** tab and download `Metasploitable3-ub1404.ova` (or the lat
 ## Step 2: Import the OVA into VMware Workstation
 
 ### 2.1 Open the OVA File
-In VMware Workstation Pro, go to **File → Open** and select the downloaded `.ova` file. Alternatively, extract the `.ova` archive (using 7-Zip or WinRAR) and open the `.vmx` or `.ovf` file inside.
+
+In VMware Workstation Pro, click **Open a Virtual Machine** from the Home screen and select the downloaded `.ova` file. VMware will automatically import the virtual machine.
+
+[Open VM](screenshots/metasploitable3/step2-1-open-vm.png)
 
 ### 2.2 Import / Accept the Virtual Machine
-Follow the import wizard and click **Import** (or **Next**) to add the VM to your VMware library.
 
-![Import OVA](screenshots/metasploitable3/import-ova.png)
+In the import wizard, enter a name for the VM and select the destination folder for its files. Then click **Import** to complete the process.
+
+![Name & Destination](screenshots/metasploitable3/step2-2-name-store-new-vm.png)
+
+![Import OVA](screenshots/metasploitable3/step2-3-import-ova.png)
 
 ---
 
