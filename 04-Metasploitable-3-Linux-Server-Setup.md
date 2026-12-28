@@ -49,7 +49,7 @@ Go to **VM → Settings → Network Adapter** and select **Host-only**.
 ### 3.2 Save and Power On
 Save the settings and power on the virtual machine. Wait for it to boot completely.
 
-![Network Settings](screenshots/metasploitable3/network-settings.png)
+![Power On](screenshots/metasploitable3/step4-1-power-on.png)
 
 ---
 
