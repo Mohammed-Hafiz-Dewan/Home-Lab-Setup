@@ -44,7 +44,7 @@ Go to **VM → Settings → Network Adapter** and select **Host-only**.
 
 ![Network Settings](screenshots/metasploitable3/step3-1-network-settings.png)
 
-![Network Host Only](screenshots/metaspolitable3/step3-2-network-host-only.png)
+![Network Host Only](screenshots/metasploitable3/step3-2-network-host-only.png)
 
 ### 3.2 Save and Power On
 Save the settings and power on the virtual machine. Wait for it to boot completely.
