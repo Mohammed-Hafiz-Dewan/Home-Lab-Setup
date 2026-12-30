@@ -1,4 +1,4 @@
-![Windows XP Pro](screenshots/)
+![Windows XP Pro](screenshots/windows xp pro/banner-windows-xp-pro.png)
 
 <h1 align="center">Vulnerable Windows XP Pro Setup in VMware Workstation</h1>
 
