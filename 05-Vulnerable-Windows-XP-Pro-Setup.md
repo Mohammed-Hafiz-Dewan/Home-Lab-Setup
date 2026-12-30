@@ -12,7 +12,7 @@ Navigate to the Internet Archive website page: <h4 align="center">(https://archi
 ### 1.1 Download the ISO File
 Download the Windows XP `.iso` image.
 
-![Download ISO](screenshots/windows-xp/download-iso.png)
+![Download ISO](screenshots/windows-xp-pro/step1-2-download-windows-xp.png)
 
 ---
 
