@@ -21,29 +21,34 @@ Download the Windows XP `.iso` image.
 ### 2.1 Open New Virtual Machine Wizard
 In VMware Workstation Pro, click **Create a New Virtual Machine** from the Home screen.
 
-![New VM Wizard](screenshots/windows-xp/new-vm.png)
+![New VM Wizard](screenshots/windows-xp-pro/step2-1-new-vm.png)
 
 ### 2.2 Select Configuration Type
 Choose **Typical (recommended)** and click **Next**.
 
+![New VM Wizard](screenshots/windows-xp-pro/step2-2-typical-click.png)
+
 ### 2.3 Select Installer Disc Image
 Select **Installer disc image file (iso)** and browse to the downloaded Windows XP ISO.
 
-![Select ISO](screenshots/windows-xp/select-iso.png)
+![Select ISO](screenshots/windows-xp-pro/step2-3-select-iso-image.png)
 
-### 2.4 Select Guest Operating System
-Choose **Microsoft Windows** as the guest OS and select **Windows XP Professional** (or the closest available version).
-
-### 2.5 Name the Virtual Machine
+### 2.4 Name the Virtual Machine
 Give a meaningful name, e.g., `Windows-XP-Target`.
 
-### 2.6 Specify Disk Capacity
+![VM Name](screenshots/windows-xp-pro/step2-4-vm-name-location.png)
+
+### 2.5 Specify Disk Capacity
 Set disk size to at least **10–20 GB** and choose **Store virtual disk as a single file**.
 
-### 2.7 Customize Hardware (Optional)
+![Disk Capacity](screenshots/windows-xp-pro/step2-5-disk-capacity.png)
+
+### 2.6 Customize Hardware (Optional)
 Set RAM to **512 MB – 1 GB** and CPU cores to **1–2** for better performance.
 
-### 2.8 Finish
+![Customize Hardware](screenshots/windows-xp-pro/step2-6-hardware-capacity.png)
+
+### 2.7 Finish
 Review the summary and click **Finish** to create the VM.
 
 ---
