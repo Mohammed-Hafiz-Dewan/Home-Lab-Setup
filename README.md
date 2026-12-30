@@ -24,7 +24,7 @@ Follow the guides in order:
 2. [Kali Linux Setup](./02-Kali-Linux-Setup.md)
 3. [Metasploitable 2 Linux Setup](./03-Metasploitable-2-Linux-Setup.md)
 4. [Metasploitable 3 Linux Server Setup](./04-Metasploitable-3-Linux-Server-Setup.md)
-5. [Vulnerable Windows XP Pro Setup]*(Planned)*
+5. [Vulnerable Windows XP Pro Setup](./05-Vulnerable-Windows-XP-Pro-Setup.md)
 6. [OWASP Broken Web Apps]*(Planned)*
 
 > *Guides marked as (Planned) will be added soon.*
