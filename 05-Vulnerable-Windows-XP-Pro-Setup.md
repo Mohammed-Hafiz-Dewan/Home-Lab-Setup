@@ -4,7 +4,10 @@
 
 ## Step 1: Obtain the Windows XP ISO
 
-Download the Windows XP ISO from a trusted source for lab use only:(https://archive.org/details/WinXPProSP3x86)
+Download the Windows XP ISO from a trusted source for lab use only.
+Navigate to the Internet Archive website page: (https://archive.org/details/WinXPProSP3x86)
+
+![Archive Home Page](screenshots/windows-xp-pro/step1-1-archive-home-page.png)
 
 ### 1.1 Download the ISO File
 Download the Windows XP `.iso` image.
