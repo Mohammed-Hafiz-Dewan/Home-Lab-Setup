@@ -43,10 +43,12 @@ Go to **VM → Settings → Network Adapter** and select **Host-only**.
 
 > ⚠️ **Never use Bridged mode** for vulnerable machines, as it exposes the VM directly to your physical network.
 
+![Network Settings](screenshots/owasp-bwa/step3-1-network-settings.png)
+
 ### 3.2 Power On the VM
 Save the settings and power on the virtual machine. Wait for it to boot completely.
 
-![Network Settings](screenshots/owasp-bwa/network-settings.png)
+![Power On](screenshots/owasp-bwa/step3-2-power-on.png)
 
 ---
 
