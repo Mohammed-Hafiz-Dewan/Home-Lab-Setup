@@ -55,22 +55,57 @@ Review the summary and click **Finish** to create the VM.
 
 ## Step 3: Install Windows XP
 
-### 3.1 Boot from the ISO
-Power on the VM and press any key to boot from the CD/DVD. Follow the Windows XP installation wizard.
+### 3.1 Boot from the ISO and Start Setup
+After booting from the Windows XP ISO, the **Windows XP Professional Setup** screen appears.
 
-![Windows XP Setup](screenshots/windows-xp/setup.png)
+Press **ENTER** to continue with the Windows XP installation.
+
+![Open VM](screenshots/windows-xp-pro/step3-1-open-vm.png)
+
+![Windows Setup](screenshots/windows-xp-pro/step3-2-setup-windows.png)
+
+![Setup Agreement](screenshots/windows-xp-pro/step3-3-setup-agree.png)
+
+![Start Installation](screenshots/windows-xp-pro/step3-4-enter-install.png)
+
+![Partition NTFS](screenshots/windows-xp-pro/step3-5-partition-ntfs.png)
 
 ### 3.2 Language and Regional Settings
 Select your preferred language and keyboard layout.
 
-### 3.3 Disk Partitioning
-Create a partition and format it using **NTFS**.
+![Language Regional Settings](screenshots/windows-xp-pro/step3-2-1-language-regional.png)
 
-### 3.4 License and Product Key
-Enter the product key if required by the installer.
+![Personalize Software](screenshots/windows-xp-pro/step3-2-2-personalize-software.png)
 
-### 3.5 Complete Installation
-Wait for the files to copy and the system to reboot. After setup completes, set the computer name, time zone, and administrator password.
+### 3.3 License and Product Key
+Enter the product key (MRX3F-47B9T-2487J-KWKMF-RPWBY).
+
+![License and Product Key](screenshots/windows-xp-pro/step3-2-3-product-key.png)
+
+![Name & Password](screenshots/windows-xp-pro/step3-2-4-name-password.png)
+
+![Date & Time](screenshots/windows-xp-pro/step3-2-5-date-time.png)
+
+![Network Settings](screenshots/windows-xp-pro/step3-2-6-network-settings.png)
+
+![Workgroup and Domain](screenshots/windows-xp-pro/step3-2-7-workgroup-domain.png)
+
+
+
+### 3.4 Complete Installation
+Complete the following steps to finish the Windows XP installation.
+
+![Step1 Complete Installation](screenshots/windows-xp-pro/step3-2-8-complete-installation.png)
+
+![Step2 Complete Installation](screenshots/windows-xp-pro/step3-2-9-complete-installation.png)
+
+![Step3 Complete Installation](screenshots/windows-xp-pro/step3-2-10-complete-installation.png)
+
+![Step4 Complete Installation](screenshots/windows-xp-pro/step3-2-11-complete-installation.png)
+
+![Step5 Complete Installation](screenshots/windows-xp-pro/step3-2-12-complete-installation.png)
+
+![Windows Ready](screenshots/windows-xp-pro/step4-1-windows-ready.png)
 
 ---
 
@@ -80,8 +115,14 @@ Wait for the files to copy and the system to reboot. After setup completes, set 
 Go to **VM → Settings → Network Adapter** and select **Host-only**. 
 > ⚠️ **Never use Bridged mode** for vulnerable machines, as it exposes the VM directly to your physical network.
 
+![Network Host-only](screenshots/windows-xp-pro/step4-2-network-hostonly.png)
+
 ### 4.2 Verify Network Connectivity
 After logging in, open **Command Prompt** (`cmd`) and check the IP address:
 
 ```cmd
 ipconfig
+```
+![Network Connectivity](screenshots/windows-xp-pro/step4-3-network-connectivity.png)
+
+<h2 align="center">Vulnerable Windows XP is ready for practice! 💻🪟🚀</h2>
