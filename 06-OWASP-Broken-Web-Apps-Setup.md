@@ -7,9 +7,9 @@
 Download the pre-built OWASP Broken Web Apps virtual machine from SourceForge.
 
 ### 1.1 Visit the SourceForge Page
-Navigate to the official OWASP BWA page:
+Navigate to the official OWASP BWA page: (https://sourceforge.net/projects/owaspbwa/)
 
-[OWASP Broken Web Applications](https://sourceforge.net/projects/owaspbwa/)
+![SOURCEFORGE MAIN PAGE](screenshots/owasp-bwa/step1-1-sourceforge-main-page.png)
 
 ### 1.2 Download the OVA File
 Click **Files** and download `OWASP_Broken_Web_Apps_VM_1.2.ova` (or the latest available version).
