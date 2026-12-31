@@ -99,3 +99,12 @@ http://<OWASP BWA IP Address>
 
 > **Note:** If the page does not load, verify that both VMs are powered on, using the same **Host-only** network, and that the IP address is correct.
 
+### 5.3 Access a Vulnerable Web Application
+
+Click on any application from the list--for example, DVWA `Damn Vulnerable Web Application`--to begin web application security testing.
+
+![Access Vuln Web App](screenshots/owasp-bwa/step5-4-select-dvwa.png)
+
+![DVWA Home Page](screenshots/owasp-bwa/step5-5-dvwa-home-page.png)
+
+<h2 align="center">OWASP Broken Web Apps is ready for practice! 💻🕸️🚀</h2>
