@@ -70,5 +70,4 @@ After logging in, check the IP address of the VM:
 ```bash
 ifconfig
 ```
-![Verify IP Address](screeshots/owasp-bwa/step4-2-verify-ip-address.png)
-
+![Verify IP Address](screenshots/owasp-bwa/step4-2-verify-ip-address.png)
