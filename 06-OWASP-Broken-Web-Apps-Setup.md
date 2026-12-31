@@ -1,4 +1,4 @@
-![Banner OWASP BWA](screenshots/banner-owasp-bwa.png)
+![Banner OWASP BWA](screenshots/owasp-bwa/banner-owasp-bwa.png)
 
 <h1 align="center">OWASP Broken Web Apps (BWA) Setup in VMware Workstation</h1>
 
