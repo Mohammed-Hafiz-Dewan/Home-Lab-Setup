@@ -11,12 +11,12 @@ Navigate to the official OWASP BWA page: (https://sourceforge.net/projects/owasp
 
 ![SOURCEFORGE MAIN PAGE](screenshots/owasp-bwa/step1-1-sourceforge-main-page.png)
 
-### 1.2 Download the OVA File
+### 1.2 Download the VMX File
 Click **Download** and download the `OWASP_Broken_Web_Apps_VM_1.2.zip` archive. Extract the ZIP file to get the `.vmx` file inside.
 
-![Download Page](screenshots/owasp-bwa/step1-2-download-ova.png)
+![Download Page](screenshots/owasp-bwa/step1-2-download-vmx.png)
 
-![Extract Zip Archive](screenshots/owasp-bwa/step1-3-unzip-ova.png)
+![Extract Zip Archive](screenshots/owasp-bwa/step1-3-unzip-vmx.png)
 ---
 
 ## Step 2: Import the VMX into VMware Workstation
