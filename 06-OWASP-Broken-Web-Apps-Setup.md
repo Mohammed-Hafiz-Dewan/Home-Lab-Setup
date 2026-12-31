@@ -62,10 +62,13 @@ Log in using the default credentials:
 
 > **Note:** This VM is intentionally vulnerable and should only be run in an isolated lab environment.
 
-![Login Screen](screenshots/owasp-bwa/login-screen.png)
+![Login Screen](screenshots/owasp-bwa/step4-1-login-page.png)
 
 ### 4.2 Verify the IP Address
 After logging in, check the IP address of the VM:
 
 ```bash
 ifconfig
+```
+![Verify IP Address](screeshots/owasp-bwa/step4-2-verify-ip-address.png)
+
