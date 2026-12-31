@@ -84,7 +84,9 @@ After confirming the OWASP BWA IP address, open the web applications from your K
 
 From the Kali Linux desktop, open the **Firefox** browser (or Chromium) from the application menu or dock.
 
-![Firefox in Kali](screenshots/owasp-bwa/kali-firefox.png)
+![Firefox in Kali](screenshots/owasp-bwa/step5-1-firefox-browser.png)
+
+![Firefox Home Page](screenshots/owasp-bwa/step5-2-firefox-home-page.png)
 
 ### 5.2 Enter the OWASP BWA IP Address
 
@@ -92,5 +94,8 @@ In the Firefox address bar, type the IP address of the OWASP BWA virtual machine
 
 ```text
 http://<OWASP BWA IP Address>
+```
+![OWASP BWA Home Page](screenshots/owasp-bwa/step5-3-owasp-bwa-home-page.png)
 
+> **Note:** If the page does not load, verify that both VMs are powered on, using the same **Host-only** network, and that the IP address is correct.
 
