@@ -24,10 +24,15 @@ Click **Download** and download the `OWASP_Broken_Web_Apps_VM_1.2.zip` archive. 
 ### 2.1 Open the VMX File
 In VMware Workstation Pro, click **Open a Virtual Machine** from the Home screen (or go to **File → Open**) and select the downloaded `.vmx` file.
 
-### 2.2 Complete the Import
-Follow the import wizard, set a name (e.g., `OWASP-BWA`) and destination path, then click **Import**.
+![Open VM](screenshots/owasp-bwa/step2-1-open-vm.png)
 
-![Import OVA](screenshots/owasp-bwa/import-ova.png)
+![Open VMX](screenshots/owasp-bwa/step2-2-open-vmx.png)
+
+![Power On VM](screenshots/owasp-bwa/step2-3-power-on.png)
+
+![Follow Wizard](screenshots/owasp-bwa/step2-4-select-copiedit.png)
+
+![Complete Setup](screenshots/owasp-bwa/step2-5-setup-complete.png)
 
 ---
 
