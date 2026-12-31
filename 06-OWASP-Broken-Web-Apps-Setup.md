@@ -101,7 +101,7 @@ http://<OWASP BWA IP Address>
 
 ### 5.3 Access a Vulnerable Web Application
 
-Click on any application from the list--for example, DVWA `Damn Vulnerable Web Application`--to begin web application security testing.
+Click on any application from the list--for example, DVWA `(Damn Vulnerable Web Application)`--to begin web application security testing.
 
 ![Access Vuln Web App](screenshots/owasp-bwa/step5-4-select-dvwa.png)
 
